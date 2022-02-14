@@ -1,0 +1,1 @@
+the tests were conducting using simpleLogger.py file for 24 hours. first test was checking the battery life. each subsequent test will be data taken for 24 hours.
