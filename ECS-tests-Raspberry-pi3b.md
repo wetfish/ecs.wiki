@@ -5,7 +5,11 @@ the tests were conducting using simpleLogger.py file for 24 hours. first test wa
 
 
 **dht11 sensor 24 hour test:**
-[24hour-test-dht11.csv](https://github.com/wetfish/ecs/files/8075767/24hour-test-dht11.csv <p>battery was unable to run hdmi display so the 5v usb battery output was turned off, resulting in a hard shutdown for the pi3 and dht11. no noticeable damage. </p>
+[24hour-test-dht11.csv](https://github.com/wetfish/ecs/files/8075767/24hour-test-dht11.csv <p>battery was unable to run hdmi display so the 5v usb battery output was turned off, resulting in a hard shutdown for the pi3 and dht11. no noticeable damage. the hdmi display not running after being replugged in maybe due to a configuration in boot settings </p>
+
+**ds18b20 sensor 24 hour test:**
+[24hour-test-ds18b20.csv](https://github.com/wetfish/ecs/files/8139012/24hour-test-ds18b20.csv)
+<p>several difficulties in taking the test but the temperature sensor when wired properly and when the settings on the pi are configured properly work well. </p>
 
 
 
