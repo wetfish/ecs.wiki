@@ -7,7 +7,7 @@
 
 
 ### Pressure sensors
-- BMx280 ([BME280](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf), [BMP280](https://cdn-shop.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf) looks good, has humidity and temp sensor also. But temp will read 1-2C higher bc of self heating. Uses i2c.
+- BMx280 ([BME280](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf), [BMP280](https://cdn-shop.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf)) looks good, has humidity and temp sensor also. But temp will read 1-2C higher bc of self heating. Uses i2c.
 - [DPS310](https://www.infineon.com/dgdl/Infineon-DPS310-DS-v01_00-EN.pdf?fileId=5546d462576f34750157750826c42242) only provides temp and pressure reading. Uses i2c.
 
 ### ADC chip (rpi has no Analog to Digital Conversion, so there are chips that do that)
@@ -21,8 +21,8 @@
 - [LTR390](https://optoelectronics.liteon.com/upload/download/DS86-2015-0004/LTR-390UV_Final_%20DS_V1%201.pdf) - narrower spectral range (300-350nm), but has integrated ADC and uses I2C
 
 ### Visible light
-- photodiode/photoresistor - very cheap, but require voltage divider circuit and ADC
-- Veml7700 - converts to lux, uses I2C
+- [phototransistor](https://cdn-shop.adafruit.com/product-files/2831/HW5P-1_2015__1_.pdf)/[photoresistor](http://yourduino.com/docs/Photoresistor-5516-datasheet.pdf) - very cheap, but require voltage divider circuit and ADC
+- [Veml7700](https://www.vishay.com/docs/84286/veml7700.pdf) - converts to lux, uses I2C
 
 ### PIR (animal/motion sensor)
-- Adafruit PIR sensor - uses 5v, output is 3.3v HIGH/LOW
+- [Adafruit PIR sensor](https://www.adafruit.com/product/189) - uses 5v, output is 3.3v HIGH/LOW
