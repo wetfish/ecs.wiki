@@ -7,18 +7,18 @@
 
 
 ### Pressure sensors
-- BMx280 looks good, has humidity and temp sensor also. But temp will read 1-2C higher bc of self heating. Uses i2c.
-- DPS310 only provides pressure reading, so good to combo with T/H sensors. Uses i2c.
+- BMx280 ([BME280](https://cdn-shop.adafruit.com/datasheets/BST-BME280_DS001-10.pdf), [BMP280](https://cdn-shop.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf) looks good, has humidity and temp sensor also. But temp will read 1-2C higher bc of self heating. Uses i2c.
+- [DPS310](https://www.infineon.com/dgdl/Infineon-DPS310-DS-v01_00-EN.pdf?fileId=5546d462576f34750157750826c42242) only provides temp and pressure reading. Uses i2c.
 
 ### ADC chip (rpi has no Analog to Digital Conversion, so there are chips that do that)
-- ADS1015 - 12bit resolution, I2C, 4 analog inputs - can be used in lieu of arduino for combining inputs
+- [ADS1015](https://www.ti.com/product/ADS1015) - 12bit resolution, I2C, 4 analog inputs - can be used in lieu of arduino for combining inputs
 
 ### Wind speed
-- Adafruit anemometer - needs higher voltage than the rest of the stuff ~ 9V - maybe use boost converter, will need ADC to read
+- [Adafruit anemometer](https://www.adafruit.com/product/1733#technical-details) - needs higher voltage than the rest of the stuff ~ 9V - maybe use boost converter, will need ADC to read
     
 ### UV index
-- GUVA-S12SD - covers most of UVA and UVB (230-370nm), but needs ADC
-- LTR390 - narrower spectral range (300-350nm), but has integrated ADC and uses I2C
+- [GUVA-S12SD](https://cdn-shop.adafruit.com/datasheets/1918guva.pdf) - covers most of UVA and UVB (230-370nm), but needs ADC
+- [LTR390](https://optoelectronics.liteon.com/upload/download/DS86-2015-0004/LTR-390UV_Final_%20DS_V1%201.pdf) - narrower spectral range (300-350nm), but has integrated ADC and uses I2C
 
 ### Visible light
 - photodiode/photoresistor - very cheap, but require voltage divider circuit and ADC
