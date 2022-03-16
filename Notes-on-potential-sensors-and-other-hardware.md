@@ -1,3 +1,9 @@
+### Development Boards
+- [esp32](http://esp32.net)
+- [arduino mkr1000] (https://store-usa.arduino.cc/collections/iot/products/arduino-mkr1000-wifi-with-headers-mounted)
+- [arduino nano iot] (https://store-usa.arduino.cc/collections/iot/products/arduino-nano-33-iot)
+- [ARDUINO UNO WiFi REV2] (https://store-usa.arduino.cc/collections/iot/products/arduino-uno-wifi-rev2)
+
 ### Temperature sensors
 - [DHT11’s](https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf) range, accuracy, and resolution seem insufficient
 - [DHT22](https://www.sparkfun.com/datasheets/Sensors/Temperature/DHT22.pdf) looks good, and also has humidity sensor integrated
