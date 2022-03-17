@@ -44,7 +44,7 @@ Each additional sensor should increase power consumption, but optimizations in h
 - Assuming solar panels rated at STC, with irradiance = 1000 W/m^2
 - [Irradiation](https://globalsolaratlas.info/map?c=40.519019,-105.218811,11&s=40.571197,-105.067749&m=site) at spot near Fort Collins, CO is about 5.5 kWh/m^2/day, so irradiance of 229.1 W/m^2 on average.
 - Using estimate of 4.2W from [ECS tests](https://github.com/wetfish/ecs/wiki/ECS-tests-Raspberry-pi3b) & assuming 30% system losses
-- `4.2W / (1-.3) / (1000W/m^2 / 229.1W/m^2) = 26.19 W`
+- `4.2W / (1-.3) / (229.1W/m^2 / 1000W/m^2) = 26.19 W`
 - The panel should be rated at least 26.19W
 - [30W Solar Panel with 12V charge controller](https://www.amazon.com/Apowery-Monocrystalline-Maintainer-Controller-Extension/dp/B097J9RXX3/ref=sr_1_4?keywords=30%2Bwatt%2Bsolar%2Bpanel&qid=1647471369&sr=8-4&th=1) - charge controller meant for 12V lead-acid battery, ~14.5% oversized
 - [50W Goal Zero Solar Panel](https://www.goalzero.com/shop/solar-panels/boulder-50-solar-panel/) - interfaces nicely with Goalzero Yeti battery, ~90.9% oversized
