@@ -1,8 +1,9 @@
-### Development Boards
-- [esp32](http://esp32.net)
-- [arduino mkr1000] (https://store-usa.arduino.cc/collections/iot/products/arduino-mkr1000-wifi-with-headers-mounted)
-- [arduino nano iot] (https://store-usa.arduino.cc/collections/iot/products/arduino-nano-33-iot)
-- [ARDUINO UNO WiFi REV2] (https://store-usa.arduino.cc/collections/iot/products/arduino-uno-wifi-rev2)
+### low power Development Boards
+- raspberry pi zero w -if collecting sensor data, this board would use less power and work with the current ecs code, or require minimal modification.
+- [esp32](http://esp32.net) most powerful board has wifi, could program for a lot of functionality but may be overkill with 4mb of flash
+- [arduino mkr1000](https://store-usa.arduino.cc/collections/iot/products/arduino-mkr1000-wifi-with-headers-mounted) middle of the road for storage and powerusage
+- [arduino nano iot](https://store-usa.arduino.cc/collections/iot/products/arduino-nano-33-iot) has 256k flash storage, and slow clock but is the lowest power consumption.
+- [ARDUINO UNO WiFi REV2](https://store-usa.arduino.cc/collections/iot/products/arduino-uno-wifi-rev2) same storage capacity as the uno but with wifi
 
 ### Temperature sensors
 - [DHT11’s](https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf) range, accuracy, and resolution seem insufficient
