@@ -1,9 +1,11 @@
-### low power Development Boards
+### Low power Development Boards
 - raspberry pi zero w -if collecting sensor data, this board would use less power and work with the current ecs code, or require minimal modification.
 - [esp32](http://esp32.net) most powerful board has wifi, could program for a lot of functionality but may be overkill with 4mb of flash
 - [arduino mkr1000](https://store-usa.arduino.cc/collections/iot/products/arduino-mkr1000-wifi-with-headers-mounted) middle of the road for storage and powerusage
 - [arduino nano iot](https://store-usa.arduino.cc/collections/iot/products/arduino-nano-33-iot) has 256k flash storage, and slow clock but is the lowest power consumption.
 - [ARDUINO UNO WiFi REV2](https://store-usa.arduino.cc/collections/iot/products/arduino-uno-wifi-rev2) same storage capacity as the uno but with wifi
+
+***
 
 ### Temperature sensors
 - [DHT11’s](https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf) range, accuracy, and resolution seem insufficient
@@ -33,3 +35,16 @@
 
 ### PIR (animal/motion sensor)
 - [Adafruit PIR sensor](https://www.adafruit.com/product/189) - uses 5v, output is 3.3v HIGH/LOW
+
+***
+
+### Solar Panel Sizing
+
+Each additional sensor should increase power consumption, but optimizations in hw and sw should lower it. We should test more extensively for a better estimate of power requirements.
+- Assuming solar panels rated at STC, with irradiance = 1000 W/m^2
+- [Irradiation](https://globalsolaratlas.info/map?c=40.519019,-105.218811,11&s=40.571197,-105.067749&m=site) at spot near Fort Collins, CO is about 5.5 kWh/m^2/day, so irradiance of 229.1 W/m^2 on average.
+- Using estimate of 4.2W from [ECS tests](https://github.com/wetfish/ecs/wiki/ECS-tests-Raspberry-pi3b) & assuming 30% system losses
+- `4.2W / (1-.3) / (1000W/m^2 / 229.1W/m^2) = 26.19 W`
+- The panel should be rated at least 26.19W
+- [30W Solar Panel with 12V charge controller](https://www.amazon.com/Apowery-Monocrystalline-Maintainer-Controller-Extension/dp/B097J9RXX3/ref=sr_1_4?keywords=30%2Bwatt%2Bsolar%2Bpanel&qid=1647471369&sr=8-4&th=1) - charge controller meant for 12V lead-acid battery, ~14.5% oversized
+- [50W Goal Zero Solar Panel](https://www.goalzero.com/shop/solar-panels/boulder-50-solar-panel/) - interfaces nicely with Goalzero Yeti battery, ~90.9% oversized
