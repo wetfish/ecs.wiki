@@ -1,3 +1,5 @@
+## Battery Life and Temp Logging Tests
+
 the tests were conducting using simpleLogger.py file for 24 hours. first test was checking the battery life. each subsequent test will be data taken for 24 hours. all tests were conducted with a goalzero yeti 150 using lead acid chemistry at 14ah(168wh); tests were conducted inside of a shielded 55gallon drum to protect the pi3b+ and sensor from direct moisture, debris and wind. and placed on a wooden porch. some variation and outliers in the data set are due to me bringing the battery, pi3, and sensor combo inside to switch sensors and start and stop the simple logger program again for each test. 
 
 **battery duration test:**
@@ -21,4 +23,16 @@ the tests were conducting using simpleLogger.py file for 24 hours. first test wa
 <p>several difficulties in taking the test but the temperature sensor when wired properly and when the settings on the pi are configured properly work well. </p>
 
 
+***
 
+## Power Consumption Tests
+
+Tests were done using an AT34 USB Power Meter, Raspberry Pi 3B, and DHT11 sensor. Raspberry Pi was connected to wifi network, but no USB or HDMI devices connected. Each set of conditions was run for an hour to find cumulative power consumption over that hour.
+
+- Running logger at 700Mhz clock speed: 1487mWh => 1.49W
+- Rpi idling at 700Mhz clock speed: 1475mWh => 1.48W
+- Running logger at 100Mhz clock speed: 1458mWh => 1.46W
+- Rpi idling at 100Mhz clock speed: 1465mWh => 1.47W
+
+Very small variations in power usage recorded. It seems like it will be difficult to reduce the power usage by a meaningful amount using clock speed or sensorlogger code optimization. 
+To get more precise and timely results, a custom power meter can be constructed to log data.
