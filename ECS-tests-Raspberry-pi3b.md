@@ -10,7 +10,9 @@ the tests were conducting using simpleLogger.py file for 24 hours. first test wa
 [24hour-dht22-test.csv](https://github.com/wetfish/ecs/files/8168610/24hour-dht22-test.csv)
 <p>went with minimal problems, board received some water but data was ok.</p>
 
-[24hourtest-dht22-samplerate-1min.csv](https://github.com/wetfish/ecs/files/8230942/24hourtest-dht22-samplerate-1min.csv)
+[24hourTest-dht22-1minSampleRate.csv](https://github.com/wetfish/ecs/files/8308311/24hourTest-dht22-1minSampleRate.csv)
+
+
 
 <p>same sensor same amount of time, sampling at 1 minute intervals, 2 hours of data cut off for an unknown reason, will need to be repeated with hdmi cord settings set up to detect screen plugin</p>
 
