@@ -7,11 +7,20 @@ the tests were conducting using simpleLogger.py file for 24 hours. first test wa
 
 
 **dht11 sensor 24 hour test:**
-[24hour-test-dht11.csv](https://github.com/wetfish/ecs/files/8075767/24hour-test-dht11.csv) <p>battery was unable to run hdmi display so the 5v usb battery output was turned off, resulting in a hard shutdown for the pi3 and dht11. no noticeable damage. the hdmi display not running after being replugged in maybe due to a configuration in boot settings </p>
+[24hour-test-dht11.csv](https://github.com/wetfish/ecs/files/8075767/24hour-test-dht11.csv) 
+
+<p>battery was unable to run hdmi display so the 5v usb battery output was turned off, resulting in a hard shutdown for the pi3 and dht11. no noticeable damage. the hdmi display not running after being replugged in maybe due to a configuration in boot settings </p>
+dht11 1 min sample rate
+
+[24hour-dht11-1minSamplerate.csv](https://github.com/wetfish/ecs/files/8310788/24hour-dht11-1minSamplerate.csv)
+
+
+
 **dht22 sensor 24 hour test:**
 [24hour-dht22-test.csv](https://github.com/wetfish/ecs/files/8168610/24hour-dht22-test.csv)
 <p>went with minimal problems, board received some water but data was ok.</p>
 
+dht22 sensor 1minSamplerate 
 [24hourTest-dht22-1minSampleRate.csv](https://github.com/wetfish/ecs/files/8308311/24hourTest-dht22-1minSampleRate.csv)
 
 
