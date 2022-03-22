@@ -31,6 +31,11 @@ dht22 sensor 1minSamplerate
 [24hour-test-ds18b20.csv](https://github.com/wetfish/ecs/files/8139012/24hour-test-ds18b20.csv)
 <p>several difficulties in taking the test but the temperature sensor when wired properly and when the settings on the pi are configured properly work well. </p>
 
+ds18b20 24hour test 1min sample rate
+
+[24hour-ds18b20-1minSamplerate.csv](https://github.com/wetfish/ecs/files/8322892/24hour-ds18b20-1minSamplerate.csv)
+
+verified the boot times in journalctl for the pi which confirms there is some sort of bug or python failure that happens within 24 hours in the code. boot times are 24 hours apart while the minute sample rate cuts short 3 hours.
 
 ***
 
