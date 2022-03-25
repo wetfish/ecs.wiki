@@ -13,6 +13,7 @@ the tests were conducting using simpleLogger.py file for 24 hours. first test wa
 dht11 1 min sample rate
 
 [24hour-dht11-1minSamplerate.csv](https://github.com/wetfish/ecs/files/8310788/24hour-dht11-1minSamplerate.csv)
+![dht11-24hour-test1min](https://user-images.githubusercontent.com/13123926/160057082-4030d057-1dae-4ffd-bcf6-f03231752f91.png)
 
 
 
@@ -22,6 +23,7 @@ dht11 1 min sample rate
 
 dht22 sensor 1minSamplerate 
 [24hourTest-dht22-1minSampleRate.csv](https://github.com/wetfish/ecs/files/8308311/24hourTest-dht22-1minSampleRate.csv)
+![dht22-24hourtest1min](https://user-images.githubusercontent.com/13123926/160057113-283ed686-b1a0-4665-9406-7c5ebcf7facb.png)
 
 
 
@@ -34,6 +36,8 @@ dht22 sensor 1minSamplerate
 ds18b20 24hour test 1min sample rate
 
 [24hour-ds18b20-1minSamplerate.csv](https://github.com/wetfish/ecs/files/8322892/24hour-ds18b20-1minSamplerate.csv)
+
+![ds18b20-24hourtest1min](https://user-images.githubusercontent.com/13123926/160057151-bf22bd6e-9b5b-4fb1-a13d-f2a7c2e30270.png)
 
 verified the boot times in journalctl for the pi which confirms there is some sort of bug or python failure that happens within 24 hours in the code. boot times are 24 hours apart while the minute sample rate cuts short 3 hours.
 
