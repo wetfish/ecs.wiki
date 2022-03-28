@@ -47,10 +47,11 @@ verified the boot times in journalctl for the pi which confirms there is some so
 
 Tests were done using an AT34 USB Power Meter, Raspberry Pi 3B, and DHT11 sensor. Raspberry Pi was connected to wifi network, but no USB or HDMI devices connected. Each set of conditions was run for an hour to find cumulative power consumption over that hour.
 
-- Running logger at 700Mhz clock speed: 1487mWh => 1.49W
+- Rpi running logger at 700Mhz clock speed: 1487mWh => 1.49W
 - Rpi idling at 700Mhz clock speed: 1475mWh => 1.48W
-- Running logger at 100Mhz clock speed: 1458mWh => 1.46W
+- Rpi running logger at 100Mhz clock speed: 1458mWh => 1.46W
 - Rpi idling at 100Mhz clock speed: 1465mWh => 1.47W
+- Arduino Uno (16Mhz) running logger: 265mWh => .265W
 
 Very small variations in power usage recorded. It seems like it will be difficult to reduce the power usage by a meaningful amount using clock speed or sensorlogger code optimization. 
 To get more precise and timely results, a custom power meter can be constructed to log data.
