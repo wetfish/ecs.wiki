@@ -44,7 +44,7 @@ verified the boot times in journalctl for the pi which confirms there is some so
 ***
 
 ### 7.2 Ah Battery Tests
-A 12V, 7.2 Ah MightyMax AGM lead acid battery was drained with an average current of .366A and average power of 4.52W over about 12 hrs and 32 minutes. Since AGM batteries are not recommended to be drained lower than 80% depth of discharge, and lead acid batteries can perform as low as 80% of the stated capacity before being broken in, a 64% DOD (of the stated capacity) was chosen to test. This was done to avoid inadvertently damaging the battery. The test was done in a room at a temperature of about 72F.
+A 12V, 7.2 Ah MightyMax AGM lead acid battery was drained with an average current of .366A and average power of 4.52W over about 12 hrs and 32 minutes. Since AGM batteries are not recommended to be drained lower than 80% depth of discharge, and lead acid batteries can perform as low as 80% of the stated capacity before being broken in, a 64% DOD (of the stated capacity) was chosen to test. This was done to avoid inadvertently damaging the battery. Using an INA219 sensor and an Arduino Pro Mini, voltage and current were recorded until the battery was drained of 4.608Wh. The test was done in a room at a temperature of about 72F.
 
 Plotting battery voltage versus both capacity and energy show high linearity. The equations of the best fit lines are:
 
