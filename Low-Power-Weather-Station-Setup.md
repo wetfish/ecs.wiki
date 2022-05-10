@@ -54,3 +54,12 @@ The pinout is as follows:
 <img src="https://user-images.githubusercontent.com/101291273/167525641-2a196d4e-7bd2-4a8b-ae71-d9d170147677.JPG" alt="uSDadapter" width="200"/>
 
 The micro SD card itself just needs to formatted in FAT32.
+
+---
+
+## LM2596 Voltage Regulator
+This component is used to step down the 12V battery voltage to 3.3V for the microcontroller and most sensors, and 9V for the anemometer. Supply 12V to the IN+ and IN- pads and measure the OUT+ and OUT- with a voltmeter. Use a small screwdriver to turn the potentiometer screw counterclockwise to lower the output voltage.
+
+<img src="https://user-images.githubusercontent.com/101291273/167704807-0b9c896f-faa9-4262-b265-3c14be82dc3f.JPG" alt="LM2596" height="200"/>
+
+One regulator is required for each output voltage.
