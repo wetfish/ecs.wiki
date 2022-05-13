@@ -63,3 +63,27 @@ This component is used to step down the 12V battery voltage to 3.3V for the micr
 <img src="https://user-images.githubusercontent.com/101291273/167704807-0b9c896f-faa9-4262-b265-3c14be82dc3f.JPG" alt="LM2596" height="200"/>
 
 One regulator is required for each output voltage.
+
+---
+
+## INA219 Voltage and Current Sensor Addressing
+This component can measure the voltage and current of a circuit, up to ~30V and ~3A. Since it communicates via I2C, it shares data lines with all other I2C devices. In order to change its I2C address to avoid conflicts, or to use more than one INA219 sensor, the A0 and A1 pins can be shorted to other pins on the device. By default, both A0 & A1 are pulled low (GND). The following is a schematic of the relevant components on the INA219 board.
+<figure>
+<img width="550" alt="ina219_module_schematic" src="https://user-images.githubusercontent.com/101291273/168192815-a94e60cb-1db6-41ba-aed2-fb6b017041eb.png">
+<figcaption><br>Taken from <a href="https://www.electroniclinic.com/ina219-current-sensor-with-arduino-circuit-and-code-explained/">this page</a></figcaption>
+</figure>
+<br>
+<br>
+From the picture of the actual INA219 board, it is clear that a solder blob can short Vcc to A0, A1, or both.
+<br>
+<figure>
+<img width="350" src="https://user-images.githubusercontent.com/101291273/168191827-21a647a9-cf05-4d6b-8cd8-43118a2c7a6c.JPG" alt="ina219_board">
+</figure>
+<br>
+<br>
+This table show the resultant addresses when A0 and A1 are shorted to different combinations of the other pins.
+<br>
+<figure>
+<img width="343" alt="ina219_address_pins_and_slave_addresses" src="https://user-images.githubusercontent.com/101291273/168193123-0fc46bc8-03ea-44a9-839e-8ef42269ec26.png">
+<figcaption><br>Taken from the <a href="<img width="343" alt="ina219_address_pins_and_slave_addresses" src="https://user-images.githubusercontent.com/101291273/168193123-0fc46bc8-03ea-44a9-839e-8ef42269ec26.png">INA219 datasheet</a></figcaption>
+</figure>
