@@ -72,3 +72,15 @@ Tests were done using an AT34 USB Power Meter, Raspberry Pi 3B, and DHT11 sensor
 
 Very small variations in power usage recorded. It seems like it will be difficult to reduce the power usage by a meaningful amount using clock speed or sensorlogger code optimization. 
 To get more precise and timely results, a custom power meter can be constructed to log data.
+
+---
+
+A short test was done with a NodeMCU, BME280, ADS1115 with phototransistor, 2x INA219 sensors, and Renogy Wanderer charge controller. The device was powered by a 12V battery through the charge controller and a 3.3V switching voltage regulator.
+
+- power from battery to charge controller = 653mW
+- power from charge controller to 3.3V regulator = 396mW
+- power consumed by charge controller = 257mW
+
+A 9V regulator was also powered(by the 396mW), but the anemometer was not attached.
+
+The power consumption/loss of the charge controller is a little higher than expected. We should carefully monitor the device after installation to determine if a larger battery and/or solar panel is required.
