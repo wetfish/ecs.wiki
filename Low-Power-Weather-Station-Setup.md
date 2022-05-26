@@ -17,7 +17,8 @@
 
 
 *The following is the basic circuit schematic for the microcontroller and sensors.* 
-<img width="1162" alt="schematic_mcu-sensors" src="https://user-images.githubusercontent.com/101291273/167522504-31dd5b7d-acbe-428b-adf4-e2393c773a6d.png">
+
+<img width="1162" alt="schematic_mcu-sensors" src="https://user-images.githubusercontent.com/101291273/170597206-e77d6904-ad0f-4314-8208-3e1322b65df9.png">
 
 All sensors and the MCU can be powered by the NodeMCU's USB, except the anemometer, which requires higher voltage. This can be useful for testing. Additional I2C devices can be added by connecting their SDA and SCL lines to the existing ones (brown wires in the schematic). Additional DS18B20 temperature sensors can be added by connecting its OneWire data line to that of the others (green wire in the schematic).
 
