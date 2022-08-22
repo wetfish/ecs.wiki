@@ -54,7 +54,7 @@ The pinout is as follows:
 
 <img src="https://user-images.githubusercontent.com/101291273/167525641-2a196d4e-7bd2-4a8b-ae71-d9d170147677.JPG" alt="uSDadapter" width="200"/>
 
-The micro SD card itself just needs to formatted in FAT32.
+The micro SD card itself needs to be formatted FAT32, and in order to be formatted that way, cannot be larger than 32GB.
 
 ---
 
