@@ -104,3 +104,17 @@ A 9V regulator was also powered(by the 396mW), but the anemometer was not attach
 - power consumed by charge controller = 254.21mW
 
 The power consumption/loss of the charge controller is a little higher than expected. We should carefully monitor the device after installation to determine if a larger battery and/or solar panel is required.
+
+### Battery performance vs Temperature
+
+Field data collected post-installation can help us understand the relationship between battery capacity and battery temperature. The battery used was a 12V lead acid 7.2Ah battery. Power usage remained fairly steady throughout the 33 days of data collection, although there was a ~20mA increase in power consumption after about 20 days.
+
+<img width="750" alt="Power Plot" src="https://user-images.githubusercontent.com/101291273/211122143-64aa2acd-7138-4d8d-83e9-a6efe7c5b155.png">
+
+The INA219 does not seem to report negative power flow, so all daytime power data was thrown out for the purposes of this plot. 
+
+The battery voltage data was far too noisy to numerically integrate without exacerbating the noise problem. Instead, average temperature was calculated for each night, along with the average voltage drop per hour.
+
+<img width="750" alt="Power Plot" src="https://user-images.githubusercontent.com/101291273/211123277-332da4f2-9a56-485b-953b-9267c59c38a7.png">
+
+The scatter plot shows a fairly loose relationship between voltage drop and temperature. If other variables had been controlled for, we likely would have found a more direct relationship. It is also possible that the colder temperatures affect the battery more as it is drained lower. We would be unable to see this effect since the battery stayed fairly well charged at all times. Another possibility is that the weather station's power consumption is very low relative to the size of the battery, which mitigates the effects of the low temperatures.
