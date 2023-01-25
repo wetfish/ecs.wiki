@@ -84,6 +84,8 @@ Tests were done using an AT34 USB Power Meter, Raspberry Pi 3B, and DHT11 sensor
 - Rpi idling at 100Mhz clock speed: 1465mWh => 1.47W
 - Arduino Uno (16Mhz) running logger: 265mWh => .265W
 
+- Gopro Hero 9 running in webacam mode => 3.012W
+
 Very small variations in power usage recorded. It seems like it will be difficult to reduce the power usage by a meaningful amount using clock speed or sensorlogger code optimization. 
 To get more precise and timely results, a custom power meter can be constructed to log data.
 
