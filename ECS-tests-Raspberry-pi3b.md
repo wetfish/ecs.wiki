@@ -3,7 +3,7 @@
 the tests were conducting using simpleLogger.py file for 24 hours. first test was checking the battery life. each subsequent test will be data taken for 24 hours. all tests were conducted with a goalzero yeti 150 using lead acid chemistry at 14ah(168wh); tests were conducted inside of a shielded 55gallon drum to protect the pi3b+ and sensor from direct moisture, debris and wind. and placed on a wooden porch. some variation and outliers in the data set are due to me bringing the battery, pi3, and sensor combo inside to switch sensors and start and stop the simple logger program again for each test. 
 
 **battery duration test:**
-[battery-duration-dht22.csv](https://github.com/wetfish/ecs/files/8064749/battery-duration-dht22.csv)<p>battery lasted about 40 hours which was much larger than expected, the pi3 and dht22 drew roughly 4.2watts per hour if 168wh/40h = 4.2 </p>
+[battery-duration-dht22.csv](https://github.com/wetfish/ecs/files/8064749/battery-duration-dht22.csv)<p>battery lasted about 40 hours which was much larger than expected, the pi3 and dht22 drew roughly 4.2watts if 168wh/40h = 4.2 </p>
 
 
 **dht11 sensor 24 hour test:**
