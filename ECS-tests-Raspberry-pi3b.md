@@ -107,7 +107,9 @@ A 9V regulator was also powered(by the 396mW), but the anemometer was not attach
 
 The power consumption/loss of the charge controller is a little higher than expected. We should carefully monitor the device after installation to determine if a larger battery and/or solar panel is required.
 
-### Battery performance vs Temperature
+## Battery performance vs Temperature
+
+### Field Data
 
 Field data collected post-installation can help us understand the relationship between battery capacity and battery temperature. The battery used was a 12V lead acid 7.2Ah battery. Power usage remained fairly steady throughout the 33 days of data collection, although there was a ~20mA increase in power consumption after about 20 days.
 
@@ -120,3 +122,13 @@ The battery voltage data was far too noisy to numerically integrate without exac
 <img width="750" alt="Power Plot" src="https://user-images.githubusercontent.com/101291273/211123277-332da4f2-9a56-485b-953b-9267c59c38a7.png">
 
 The scatter plot shows a fairly loose relationship between voltage drop and temperature. If other variables had been controlled for, we likely would have found a more direct relationship. It is also possible that the colder temperatures affect the battery more as it is drained lower. We would be unable to see this effect since the battery stayed fairly well charged at all times. Another possibility is that the weather station's power consumption is very low relative to the size of the battery, which mitigates the effects of the low temperatures.
+
+### Experimental Data
+
+Further tests are being done under more controlled cicumstances to better understand the battery's cold temperature performace. Preliminary results indicate low temperatures significantly adversely affect battery capacaity. The same type of 12V, 7.2Ah lead acid battery was used, an INA219 to measure electrical data, and a DS18B20 to measure temperature. A test load that consumed an average of about 680mW was used to approximate the power station's average power draw.
+
+<img width="750" alt="temp-power_tests" src="https://user-images.githubusercontent.com/101291273/219140010-5304a2f3-0503-4302-8ab6-4c632b8d9b15.png">
+
+Average voltage drops were .0157 V/hr and .127 V/hr for the high and low temperature tests, respectively.
+
+The cyclic temperature readings for the room temperature setup is due to the house's HVAC system turning on and off to maintain the temperature. The thermostat was set at 71F. The fluctuations in the low temp setup may be due to a similar phenomenon in the freezer, but since the freezer is a much smaller space, the heat from the test load may have influenced the temperature readings in an undesirable way. The device was placed near the top of the freezer as well, so the device and the freezer's thermostat were likely not reading the temperature of the same air.
