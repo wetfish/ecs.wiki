@@ -1,3 +1,4 @@
+# Weather Station Hardware
 ## Low power Development Boards
 - raspberry pi zero w -if collecting sensor data, this board would use less power and work with the current ecs code, or require minimal modification.
 - [esp32](http://esp32.net) most powerful board has wifi, could program for a lot of functionality but may be overkill with 4mb of flash
@@ -69,3 +70,38 @@ For future iterations of this weather station that will have streaming video, a 
   - [Casil 12V 18AH Lead Acid Battery](https://www.amazon.com/18AH-CA12180-Casil-Rechargeable-Battery/dp/B07TBB5KMH/ref=sr_1_29?crid=DC4CN1QGBCIC&keywords=lead+acid+battery&qid=1647737665&rnid=3760901&s=hpc&sprefix=lead+acid+battery%2Caps%2C121&sr=1-29) - 216Wh
   - [Upstart 12V 22Ah Lead Acid Battery](https://www.amazon.com/Sears-Craftsman-Diehard-Portable-Battery/dp/B00LRUVWGS/ref=sr_1_57?crid=DC4CN1QGBCIC&keywords=lead+acid+battery&qid=1647737991&rnid=3760901&s=hpc&sprefix=lead+acid+battery%2Caps%2C121&sr=1-57) - 264Wh
   - [VICI 12V 9AH Lead Acid Battery](https://www.amazon.com/VICI-Battery-Replacement-Block-Rocker/dp/B07M8YGTTS/ref=sr_1_12?c=ts&keywords=12V+Batteries&qid=1647738830&s=hpc&sr=1-12&ts_id=389574011) - 108Wh - fairly cheap so may be better for prototyping, and can still last 24hr without sun
+  
+# Live Cam Hardware
+
+## Motion Detection
+
+### PIR Sensor
+[HC-SR501](https://www.amazon.com/HC-SR501-Sensor-Infrared-Arduino-Raspberry/dp/B07KBWVJMP)  
+Requires a little modification to work as we want it. [Here is the datasheet for the device's IC.](https://www.hw2sw.com/wp-content/uploads/2012/09/BISS0001.pdf)
+***
+#### How it works
+This is the back of the sensor's PCB:  
+![HC-SR501_PCB](https://user-images.githubusercontent.com/101291273/226126474-1566bc35-52df-4c1d-be8e-5de9515c4318.png)
+
+The signal pin is driven high when the sensor detects motion. It remains high for an amount of time controlled by the time-on potentiometer in the top-left of the image. 
+
+The sensitivity adjustment potentiometer is mainly to adjust the range, but it might need tuning for false positives in the daylight.  
+
+After detecting motion and driving the Sig pin high for a duration, the sensor is locked out and will not detect anything for a time-off duration controlled by resistor R9 and capacitor C7. Specifically, the equation is:  
+`Ti = 24 * R9 * C7`  
+From testing, it seems this duration is about 5 seconds.  
+
+The jumper pins in the top-right of the image control retriggering behavior. If retriggering = false, the sensor will only detect motion once, then wait time-on duration, then wait time-off duration before trying to detect motion again. This may be good for a situation where we would want movement to trigger some sequence of actions that take time to complete. When retriggering = true, the Sig pin will remain high as long as motion is still being detected. Once motion is no longer detected it will remain high until time-on, and then the sensor will once again be inactive for the duration of time-off. 
+
+***
+#### Configuring it to trigger a camera
+
+We want retriggering behavior active, time-on as low as possible, and time-off as low as possible.
+
+- Place the retriggering select jumper on the bottom two pins, as shown in the picture. It should connect the middle pin to pin H.
+- Use a screwdriver to turn the time-on pot all the way counter-clockwise. The lowest setting gives us a time-on duration of about half a second. This should be sufficient.
+- Adjusting time-off will be a little more work. We can short circuit R9 by placing a solder blob across pins 5 and 6 on the BISS0001 IC, giving us:  
+`Ti = 24 * 0 * C7 = 0 seconds`  
+
+![HC-SR501_Ti_closeup](https://user-images.githubusercontent.com/101291273/226126675-7fce0d65-0941-44d6-b1be-6b2199f68c20.png)
+
