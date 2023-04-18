@@ -32,9 +32,10 @@ The BME280 sensor is protected by a radiation shield so that it hopefully most a
 
 ### Wind Speed, Relative Humidity, and Barometric Pressure
 
-Note that the anemometer that measures wind speed needs calibration. The weather station's location gets very windy, probably more like 100mph max rather than 15. The wind speed plots should be considered as relative measurements.
-<img width="1271" alt="rh_ws_11-28_to_4-13" src="https://user-images.githubusercontent.com/101291273/232900627-7ca138ff-0633-4754-b469-d6efee634aa9.png">  
+Note that the anemometer that measures wind speed needs calibration. The weather station's location gets very windy, probably more like 100mph max rather than 32. The wind speed plots should be considered as relative measurements.
+<img width="1291" alt="rh_ws_11-28_to_4-13" src="https://user-images.githubusercontent.com/101291273/232914238-90713357-809e-44fe-a6c1-b7d0fc04bd79.png">
+
 It may have been useful to see a relationship between wind and humidity, but the humidity sensor was apparently in an error state for the whole time, reading 0% relative humiduty.
 
 </p>
-<img width="1279" alt="ws_p_11-28_to_4-13" src="https://user-images.githubusercontent.com/101291273/232900654-0e2c9b44-9a4d-4569-bb52-5b86379eaef6.png">  
+<img width="1272" alt="ws_p_11-28_to_4-13" src="https://user-images.githubusercontent.com/101291273/232914271-6971d050-58d7-4a3e-be57-e214350e05b9.png">
