@@ -76,7 +76,9 @@ Blue line shows actual value and red is the best fit line.
 
 ## Power Consumption Tests
 
-Tests were done using an AT34 USB Power Meter, Raspberry Pi 3B, and DHT11 sensor. Raspberry Pi was connected to wifi network, but no USB or HDMI devices connected. Each set of conditions was run for an hour to find cumulative power consumption over that hour.
+### Weather station power use estimation
+
+Raspberry Pi tests were done using an AT34 USB Power Meter, Raspberry Pi 3B, and DHT11 sensor. Raspberry Pi was connected to wifi network, but no USB or HDMI devices connected. Each set of conditions was run for an hour to find cumulative power consumption over that hour.
 
 - Rpi running logger at 700Mhz clock speed: 1487mWh => 1.49W
 - Rpi idling at 700Mhz clock speed: 1475mWh => 1.48W
@@ -84,10 +86,18 @@ Tests were done using an AT34 USB Power Meter, Raspberry Pi 3B, and DHT11 sensor
 - Rpi idling at 100Mhz clock speed: 1465mWh => 1.47W
 - Arduino Uno (16Mhz) running logger: 265mWh => .265W
 
-- Gopro Hero 9 running in webacam mode => 3.012W
-
 Very small variations in power usage recorded. It seems like it will be difficult to reduce the power usage by a meaningful amount using clock speed or sensorlogger code optimization. 
 To get more precise and timely results, a custom power meter can be constructed to log data.
+
+### Webcam station power use estimation
+
+- Gopro Hero 9 running in webacam mode => 3.012W
+- Beelink minipc streaming gopro video locally over wifi. Peripherals attached: mouse, keyboard, 2x HDMI displays => 36W
+- Beelink minipc streaming gopro video locally over wifi. No peripherals => 4.2W
+
+The HDMI displays used the most power by far. The mouse and keyboard's power consumption was fairly negligable. It also did not matter whether 1 or 2 displays were attached. The power consumption was the same in either case.
+
+
 
 ---
 
