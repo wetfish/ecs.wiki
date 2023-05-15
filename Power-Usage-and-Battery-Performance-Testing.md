@@ -94,6 +94,8 @@ To get more precise and timely results, a custom power meter can be constructed 
 - Gopro Hero 9 running in webacam mode => 3.012W
 - Beelink minipc streaming gopro video locally over wifi. Peripherals attached: mouse, keyboard, 2x HDMI displays => 36W
 - Beelink minipc streaming gopro video locally over wifi. No peripherals => 4.2W
+- Beelink minipc running stress test, all peripherals => 43.9W
+- Beelink minipc running stress test, no peripherals => 6.2W
 
 The HDMI displays used the most power by far. The mouse and keyboard's power consumption was fairly negligable. It also did not matter whether 1 or 2 displays were attached. The power consumption was the same in either case.
 
